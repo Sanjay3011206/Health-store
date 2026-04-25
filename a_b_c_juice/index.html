@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Healthy Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <div class="navbar">
+    <h2>Healthy Store 🌿</h2>
+    <p>Cart: <span id="cart-count">0</span></p>
+  </div>
+
+  <!-- Products -->
+  <h1>Our Products</h1>
+
+  <div class="products">
+
+    <!-- Product 1 -->
+    <div class="card">
+      <img src="image1.webp">
+      <h2>ABC Powder</h2>
+      <p>Boosts immunity</p>
+      <p>₹250</p>
+      <button onclick="addToCart('ABC Powder', 250)">Add to Cart</button>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="card">
+      <img src="image2.webp">
+      <h2>Multi Grain Powder</h2>
+      <p>Rich in nutrients</p>
+      <p>₹300</p>
+      <button onclick="addToCart('Multi Grain Powder', 300)">Add to Cart</button>
+    </div>
+
+  </div>
+
+  <!-- Cart Section -->
+  <div class="cart">
+    <h2>Your Cart</h2>
+    <ul id="cart-items"></ul>
+    <h3>Total: ₹<span id="total">0</span></h3>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
